@@ -23,7 +23,7 @@ Behaviour that is not acceptable:
 
 ## Scope
 
-This Code of Conduct applies within all project spaces — the repository, its issues, pull requests and discussions, and the project's Open Collective page — and when an individual is representing the project in public.
+This Code of Conduct applies within all project spaces — the repository, its issues, pull requests and discussions — and when an individual is representing the project in public.
 
 ## Enforcement
 

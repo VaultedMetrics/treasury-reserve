@@ -25,7 +25,7 @@ Thank you for taking the time to contribute. This repository holds the verified 
 
 ## Decision-making
 
-VaultedMetrics LLC maintains this repository. Decisions on what is merged are made by the maintainers, in the open, on the issue or pull request itself, with the reason written down. If the maintainers change, the current maintainers hand over the organization on GitHub and the Open Collective page, and say so in the README.
+VaultedMetrics LLC maintains this repository. Decisions on what is merged are made by the maintainers, in the open, on the issue or pull request itself, with the reason written down. If the maintainers change, the current maintainers hand over the organization on GitHub, and say so in the README.
 
 ## Security
 
